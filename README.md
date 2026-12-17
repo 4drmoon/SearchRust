@@ -2,7 +2,7 @@
 
 **A fast, standalone Windows File Explorer paired with instant bilingual (English & Arabic) full-text desktop search — packaged in a single portable `.exe` with zero external DLLs.**
 
-[⬇️ Download Latest Release (`SearchRust.exe`)]([DOWNLOAD_LINK]) · [💬 Support & Contact]([SUPPORT_LINK]) · [العربية](#-العربية)
+[⬇️ Download Latest Release (`SearchRust.exe`)]([DOWNLOAD_LINK](https://github.com/4drmoon/SearchRust/releases/latest/download/SearchRust.exe)]) · [💬 Support & Contact](4drmoon@gmail.com) · [العربية](#-العربية)
 
 ---
 
@@ -34,7 +34,7 @@
 ## Download & Quick Start (Windows 10 / 11)
 
 1. **Download `SearchRust.exe`** from the latest release:
-   👉 **[Download SearchRust.exe]([DOWNLOAD_LINK])**
+   👉 **[Download SearchRust.exe]([DOWNLOAD_LINK](https://github.com/4drmoon/SearchRust/releases/latest/download/SearchRust.exe)])**
 2. **Save it in a regular folder (Important):**
    Place `SearchRust.exe` on your **Desktop** or in a regular folder such as `Documents\SearchRust` or `C:\Tools\SearchRust`.
    > ⚠️ **Do NOT save `SearchRust.exe` inside `C:\Program Files` or `C:\Program Files (x86)`** — those folders are protected by Windows UAC and are not needed for a standalone portable app.
@@ -51,7 +51,7 @@
 ## Support & Feedback
 
 Need help, want to report an issue, or have a feature request?
-👉 **[Contact Support / Open an Issue]([SUPPORT_LINK])**
+👉 **[Contact Support / Open an Issue]([4drmoon@gmail.com])**
 
 ---
 
@@ -70,7 +70,6 @@ Need help, want to report an issue, or have a feature request?
 
 ### طريقة التحميل والتشغيل (Windows 10 / 11)
 1. **حمّل الملف المستقل `SearchRust.exe`** من رابط الإصدارات:
-   👉 **[رابط التحميل]([DOWNLOAD_LINK])**
 2. **احفظ الملف في مجلد عادي (مهم جداً):**
    ضع `SearchRust.exe` على **سطح المكتب (Desktop)** أو داخل مجلد مستخدم عادي مثل `Documents\SearchRust`.
    > ⚠️ **لا تضع الملف داخل مجلد `Program Files` أو `Program Files (x86)`** لتجنب قيود صلاحيات نظام Windows.
@@ -78,7 +77,6 @@ Need help, want to report an issue, or have a feature request?
    انقر نقراً مزدوجاً على `SearchRust.exe` للبدء فوراً بدون أي تثبيت. إذا ظهرت رسالة Windows SmartScreen عند التشغيل الأول، اختر **More info** ثم **Run anyway**.
 4. **الدليل والدعم:**
    اضغط **`F1`** داخل التطبيق لفتح الدليل المرئي والجولة التفاعلية، وللمساعدة أو التواصل:
-   👉 **[رابط الدعم والتواصل]([SUPPORT_LINK])**
 
 </div>
 
