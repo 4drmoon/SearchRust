@@ -2,7 +2,7 @@
 
 **A fast, standalone Windows File Explorer paired with instant bilingual (English & Arabic) full-text desktop search — packaged in a single portable `.exe` with zero external DLLs.**
 
-[⬇️ Download Latest Release (`SearchRust.exe`)]([DOWNLOAD_LINK](https://github.com/4drmoon/SearchRust/releases/latest/download/SearchRust.exe)]) · [💬 Support & Contact](4drmoon@gmail.com) · [العربية](#-العربية)
+[⬇️ Download Latest Release (`SearchRust.exe`)]([DOWNLOAD_LINK]([https://github.com/4drmoon/SearchRust/releases/latest/download/SearchRust.exe]) · [💬 Support & Contact](4drmoon@gmail.com) · [العربية](#-العربية)
 
 ---
 
